@@ -4,4 +4,3 @@
 - if new emote with same name then automatic transfer (for seasonal emotes)
 - use embedded messages
 - role assigning feature
-- change starts_with("!command") to slice and check first element (so you can have behaviour like !plsadd !plsaddme-dota)
