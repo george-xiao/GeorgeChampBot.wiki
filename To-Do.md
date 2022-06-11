@@ -1,0 +1,7 @@
+- move meme_emojis to .env, allow us to use standard emojis as well custom emojis for meme review
+- create dota channel, and add commands for adding and removing player IDs. Add name of person in the dotabuff message
+- emote count for standard emotes is broken
+- if new emote with same name then automatic transfer (for seasonal emotes)
+- use embedded messages
+- role assigning feature
+- change starts_with("!command") to slice and check first element (so you can have behaviour like !plsadd !plsaddme-dota)
