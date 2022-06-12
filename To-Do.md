@@ -4,3 +4,4 @@
 - if new emote with same name then automatic transfer (for seasonal emotes)
 - use embedded messages
 - role assigning feature
+- [Here](https://github.com/george-xiao/GeorgeChampBot/blob/6f0f049fabbfdbaf14a866a6cbd15fc94b763ba1/GeorgeChampBot.py#L198), make multi-line comment instead of appending @Tlamia
