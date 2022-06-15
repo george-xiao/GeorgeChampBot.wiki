@@ -48,8 +48,6 @@ Admin Commands:
 !pick-movie <movie_name_or_url> : make queue<(person_@, Movie[])>, search map for key, find Movie and remove, move tuple back to end of queue
 !add-movie-admin <movie_name_or_url> : Similar to add-movie but you can add other's movies as well.
 !remove-movie-admin <movie_name_or_url> : Similar to remove-movie but you can remove other's movies as well.
-!add-watched-movie <movie_name_or_url <score> <date> <user>
-!remove-watched-movie <movie_name_or_url>
 !update-move-info <movie_name_or_url> <movie info>
 ```
 Generic Commands:
