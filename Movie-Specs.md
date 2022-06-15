@@ -13,7 +13,7 @@ class Movie:
 
 class Genre:
         genre.name: str
-        genre.sub_genres: dict List<Genre>
+        genre.sub_genres: List<Genre>
         genre.count: int
 
 
