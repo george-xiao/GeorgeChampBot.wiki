@@ -40,6 +40,7 @@ Movie Night-specific Commands:
 !add-movie <movie_name_or_url> : adds movie to personal list. Error if someone already picked it.
 !remove-movie <movie_name_or_url> : removes movie from personal list
 !vote <score> : adds vote
+!movie-info <movie name or url>
 ```
 Admin Commands:
 ```
@@ -49,8 +50,4 @@ Admin Commands:
 !add-movie-admin <movie_name_or_url> : Similar to add-movie but you can add other's movies as well.
 !remove-movie-admin <movie_name_or_url> : Similar to remove-movie but you can remove other's movies as well.
 !update-move-info <movie_name_or_url> <movie info>
-```
-Generic Commands:
-```
-!movie-info <movie name or url>
 ```
