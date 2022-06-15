@@ -1,16 +1,26 @@
 ```
 class Movie:
-	movie.name: str
+	movie.title: str
 	movie.url: str
-	movie.suggester_name: User (or str?)
-	movie.rating: float
+	movie.suggester: User
+	movie.ratings: dict (key=User, val=float)
+	movie.rank: int 
+	movie.date_watched: datetime
+        movie.genres: List<str>
 
-        def arg_is_url()
+        def get_rating() -> float
+        def __str__() -> str
+
+class Genre:
+        genre.name: str
+        genre.sub_genres: dict List<Genre>
+        genre.count: int
 
 
 class MovieNight:
 	m_movies_watched: List<Movie>
 	m_movies_to_watch: Queue<User -> Movie[]>
+	m_genres_watched: List<Genre>
         m_shelf: dict
 	
 	def add_movie_personal(movie_name_or_url: str)
@@ -27,15 +37,22 @@ class MovieNight:
 
 Movie Night-specific Commands:
 ```
-!addmovie <movie name> : adds movie to personal list
-!remove-movie <movie name or url> : removes movie from personal list
-!start-voting <movie> : join vc and play music, start 1m timer, delete all messages as they come in, at end disconnect, calculate score and update leaderboard
-!pickmovie <user> <movie name or url> : make queue<(person_@, Movie[])>, search map for key, find Movie and remove, move tuple back to end of queue
-!did-we-watch-it? <movie name or url> : lists score, date, user suggested
-!add-already-watched <movie name or url> <score> <date> <user>  (Admin only)
-!remove-already-watched <movie name or url> (Admin only)
+!add-movie <movie_name_or_url> : adds movie to personal list. Error if someone already picked it.
+!remove-movie <movie_name_or_url> : removes movie from personal list
+!vote <score> : adds vote
+```
+Admin Commands:
+```
+!start-voting <movie_name_or_url> : join vc and play music, start 1m timer, delete all messages as they come in, at end disconnect, calculate score and update leaderboard
+!remove-vote <movie_name_or_url> <user> : removes vote from user
+!pick-movie <movie_name_or_url> : make queue<(person_@, Movie[])>, search map for key, find Movie and remove, move tuple back to end of queue
+!add-movie-admin <movie_name_or_url> : Similar to add-movie but you can add other's movies as well.
+!remove-movie-admin <movie_name_or_url> : Similar to remove-movie but you can remove other's movies as well.
+!add-watched-movie <movie_name_or_url <score> <date> <user>
+!remove-watched-movie <movie_name_or_url>
+!update-move-info <movie_name_or_url> <movie info>
 ```
 Generic Commands:
 ```
-!get-movie-info <movie name or url>
+!movie-info <movie name or url>
 ```
