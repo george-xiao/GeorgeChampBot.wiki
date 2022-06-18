@@ -4,7 +4,7 @@
 * role assigning feature
 * shell script for dependency installs
 * Music Bot stretch goals: 
-* * make queueing songs no longer O(n)
-* * make volume consistent
-* * Current time indicator doesn't account for pauses (ffmpeg might help)
-* * support multiple voice calls
+  * make queueing songs no longer O(n)
+  * make volume consistent
+  * Current time indicator doesn't account for pauses (ffmpeg might help)
+  * support multiple voice calls
