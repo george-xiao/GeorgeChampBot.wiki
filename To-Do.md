@@ -1,6 +1,5 @@
 - move meme_emojis to .env, allow us to use standard emojis as well custom emojis for meme review
-- emote count for standard emotes is broken
-- if new emote with same name then automatic transfer (for seasonal emotes)
-- use embedded messages.
+- emote count for standard emotes is broken. remove need for !plsdelete and !plstransfer
+- use embedded messages. At the minimum, Message sending class should have a template for errors.
 - role assigning feature
 - shell script for dependency installs
