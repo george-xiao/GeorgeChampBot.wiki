@@ -8,3 +8,4 @@
   * make volume consistent
   * Current time indicator doesn't account for pauses (ffmpeg might help)
   * support multiple voice calls
+* BUG - Hero Id is not sequential which is causing logic issues
