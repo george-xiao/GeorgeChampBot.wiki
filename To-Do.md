@@ -8,4 +8,5 @@
   * make volume consistent
   * Current time indicator doesn't account for pauses (ffmpeg might help)
   * support multiple voice calls
-* BUG - Hero Id is not sequential which is causing logic issues
+* BUG - `Hero Id` is not sequential which is causing logic issues
+* BUG - _Weekly emote update_ and _Memer of the Week_ are calculated twice back to back
