@@ -1,4 +1,4 @@
- * New Features:
+* New Features:
   * use embedded messages. At the minimum, Message sending class should have a template for errors.
   * role assigning feature
   * movie-review
