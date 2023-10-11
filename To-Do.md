@@ -12,6 +12,7 @@
   * mechanism for hiding who sent meme
   * if same vote, person who sent first wins
   * Use classes when appropriate
+  * BUG: Changing votes on old memes causes them to be considered in 'Meme of the Week' (even if the old meme was not posted this week).
 * Emote Leaderboard:
   * Investigate emote count for standard emotes
   * Automatize !plsdelete and !plstransfer
