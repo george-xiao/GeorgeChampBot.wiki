@@ -25,4 +25,4 @@
 * Movie Night:
   * Feature: Notify channel if movie night date is updated
   * Bug: Rename `reset-hosts` to `remove-hosts` to go with current convention
-  * Nit: Handle event creation. if event doesn't exist, create one. If multiple Movie Night event exists, delete the oldest one.
+  * Nit: Handle event creation. if event doesn't exist, create one. If multiple Movie Night event exists, keep the newest one.
