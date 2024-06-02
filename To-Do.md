@@ -40,3 +40,4 @@
   * Rename `reset-hosts` to `remove-hosts` to go with current convention
 * Nits: 
   * Handle event creation. if event doesn't exist, create one. If multiple Movie Night event exists, keep the newest one.
+  * Send a second movie night alert closer to start time
