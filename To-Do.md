@@ -28,6 +28,8 @@
 * Nits: 
   * Make queueing songs no longer O(n)
 #### Dota Replay:
+* Features:
+  * Notification should tell us if player won
 * Bugs: 
   * `Hero Id` is not sequential which is causing logic issues
   * Bot misses games
