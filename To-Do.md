@@ -1,40 +1,40 @@
-* New Features:
-  * Role assigning feature
-  * Movie vote workflow
-* GeorgeChampBot:
-  * Features: 
-    * Use embedded messages. At the minimum, Message sending class should have a template for errors.
-    * Color standard for embedded messages.
-    * Shell script for dependency installs
-* Meme Review:
-  * Features:
-    * Mechanism for hiding who sent meme
-    * Deprecate meme-review channel
-  * Bugs:
-    * If same vote, person who sent first wins
-    * Changing votes on old memes causes them to be considered in 'Meme of the Week' (even if the old meme was not posted this week).
-  * Nits:
-    * Move meme_emojis to .env 
-    * Support for standard emojis
-    * Refactor to use classes
-* Emote Leaderboard:
-  * Features:
-    * Enable emote count for standard emotes
-  * Bugs: 
-    * Multiple page in leaderboard doesn't work
-* Music Bot:
-  * Bugs: 
-    * Performance issues when queueing multiple songs
-  * Nits: 
-    * Make queueing songs no longer O(n)
-* Dota Replay:
-  * Bugs: 
-    * `Hero Id` is not sequential which is causing logic issues
-    * Bot misses games
-* Movie Night:
-  * Features: 
-    * Notify channel if movie night date is updated
-  * Bugs: 
-    * Rename `reset-hosts` to `remove-hosts` to go with current convention
-  * Nits: 
-    * Handle event creation. if event doesn't exist, create one. If multiple Movie Night event exists, keep the newest one.
+#### New Features:
+* Role assigning feature
+* Movie vote workflow
+#### GeorgeChampBot:
+* Features: 
+  * Use embedded messages. At the minimum, Message sending class should have a template for errors.
+  * Color standard for embedded messages.
+  * Shell script for dependency installs
+#### Meme Review:
+* Features:
+  * Mechanism for hiding who sent meme
+  * Deprecate meme-review channel
+* Bugs:
+  * If same vote, person who sent first wins
+  * Changing votes on old memes causes them to be considered in 'Meme of the Week' (even if the old meme was not posted this week).
+* Nits:
+  * Move meme_emojis to .env 
+  * Support for standard emojis
+  * Refactor to use classes
+#### Emote Leaderboard:
+* Features:
+  * Enable emote count for standard emotes
+* Bugs: 
+  * Multiple page in leaderboard doesn't work
+#### Music Bot:
+* Bugs: 
+  * Performance issues when queueing multiple songs
+* Nits: 
+  * Make queueing songs no longer O(n)
+#### Dota Replay:
+* Bugs: 
+  * `Hero Id` is not sequential which is causing logic issues
+  * Bot misses games
+#### Movie Night:
+* Features: 
+  * Notify channel if movie night date is updated
+* Bugs: 
+  * Rename `reset-hosts` to `remove-hosts` to go with current convention
+* Nits: 
+  * Handle event creation. if event doesn't exist, create one. If multiple Movie Night event exists, keep the newest one.
