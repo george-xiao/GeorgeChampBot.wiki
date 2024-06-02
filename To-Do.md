@@ -3,6 +3,7 @@
   * Movie vote workflow
 * GeorgeChampBot:
   * Feature: Use embedded messages. At the minimum, Message sending class should have a template for errors.
+    * sdf
   * Feature: Color standard for embedded messages.
   * Feature: Shell script for dependency installs
 * Meme Review:
