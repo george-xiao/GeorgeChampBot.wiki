@@ -1,6 +1,7 @@
 #### New Features:
 * Role assigning feature
 * Movie vote workflow
+* [Logging debug information](https://discordpy.readthedocs.io/en/stable/logging.html) 
 #### GeorgeChampBot:
 * Features: 
   * Use embedded messages. At the minimum, Message sending class should have a template for errors.
