@@ -37,6 +37,7 @@
 #### Movie Night:
 * Features: 
   * Notify channel if movie night date is updated
+  * Send a daily reminder to DatabaseOwner until he acknowledges updating Google Sheets
 * Bugs: 
   * Rename `reset-hosts` to `remove-hosts` to go with current convention
 * Nits: 
