@@ -1,12 +1,11 @@
+#### GeorgeChampBot:
+* Standardize messages. Colors, images, etc. Use embedded messages. At the minimum, Message sending class should have a template for errors.
+* Add a pre-commit hook for linters/formatters. This will force devs to mainitain code quality before merging code. `.vscode/settings.json` references some linters we can use
+* Shell script for dependency installs.
 #### New Features:
 * Role assigning feature
 * Movie vote workflow
-* [Logging debug information](https://discordpy.readthedocs.io/en/stable/logging.html) 
-#### GeorgeChampBot:
-* Features: 
-  * Use embedded messages. At the minimum, Message sending class should have a template for errors.
-  * Color standard for embedded messages.
-  * Shell script for dependency installs
+* [Logging debug information](https://discordpy.readthedocs.io/en/stable/logging.html)
 #### Meme Review:
 * Features:
   * Mechanism for hiding who sent meme
