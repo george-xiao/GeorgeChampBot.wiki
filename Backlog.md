@@ -54,7 +54,7 @@
   * Make _upcomingMovie.py_ more generic (Do X every Y minutes)
   * Make _eventReminder.py_ more generic (Do X in Y minutes)
 * Bugs: 
-  * -
+  * Picking host when event does not exist does not save the host
 * Nits: 
   * Handle event creation. if an event doesn't exist, create one. If multiple Movie Night event exists, keep the newest one. (Impossible to do right now due to Discord API bug where editing an event will sometimes cause the event ID to change as well; will have to wait for Discord API to make behavior more consistent).
   * Send a second movie night alert closer to start time
